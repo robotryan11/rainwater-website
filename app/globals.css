@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: #fff; color: #1A1A1A; overflow-x: hidden; }
+h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #1A3A52; }
+::-webkit-scrollbar-thumb { background: #7EB8DA; border-radius: 3px; }
